@@ -33,4 +33,5 @@ set -eu
         echo 'Add this line to ~/.bashrc and run it in your current shell:'
         echo '  export PATH="$HOME/.local/bin:$PATH"'
     fi
+    echo 'Run s0c --help to see available commands.'
 }
