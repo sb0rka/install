@@ -3,7 +3,7 @@ set -eu
 
 # With curl | sh, the shell reads up to the closing brace before installing.
 {
-    version=v0.0.3
+    version=v0.0.4
     platform=$(uname -sm)
     case "$platform" in
         'Linux x86_64'|'Linux amd64') arch=amd64 ;;
